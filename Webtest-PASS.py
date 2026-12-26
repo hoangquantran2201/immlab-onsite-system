@@ -135,13 +135,13 @@ st.markdown(
     .imm-pill-open {
         background: rgba(16, 185, 129, 0.14);
         border-color: rgba(16, 185, 129, 0.4);
-        color: #6EE7B7;
+        color: #FFFFFF;
     }
 
     .imm-pill-closed {
         background: rgba(250, 0, 0, 0.14);
         border-color: rgba(250, 0, 0, 0.38);
-        color: #FF0000;
+        color: #FFFFFF;
     }
 
     .imm-dot {
