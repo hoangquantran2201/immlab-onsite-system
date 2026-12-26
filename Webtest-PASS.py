@@ -139,9 +139,9 @@ st.markdown(
     }
 
     .imm-pill-closed {
-        background: rgba(245, 158, 11, 0.14);
-        border-color: rgba(245, 158, 11, 0.38);
-        color: #FCD34D;
+        background: rgba(250, 0, 0, 0.14);
+        border-color: rgba(250, 0, 0, 0.38);
+        color: #FF0000;
     }
 
     .imm-dot {
@@ -151,7 +151,7 @@ st.markdown(
         display: inline-block;
     }
     .imm-dot-open { background: #10B981; box-shadow: 0 0 8px #10B981; }
-    .imm-dot-closed { background: #F59E0B; box-shadow: 0 0 8px #F59E0B; }
+    .imm-dot-closed { background: #FF0000; box-shadow: 0 0 8px #FF0000; }
 
     /* --- Card Container (Form & Section) --- */
     div[data-testid="stForm"],
