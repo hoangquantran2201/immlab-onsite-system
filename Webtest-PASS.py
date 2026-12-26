@@ -308,9 +308,9 @@ st.markdown(
         color: #A7F3D0;
     }
     .imm-banner-closed {
-        background: rgba(245, 158, 11, 0.10);
-        border: 1px solid rgba(245, 158, 11, 0.30);
-        color: #FDE68A;
+        background: rgba(250, 0, 0, 0.10);
+        border: 1px solid rgba(250, 0, 0, 0.30);
+        color: #FF0000;
     }
 
     /* --- Day Checkbox Tiles --- */
