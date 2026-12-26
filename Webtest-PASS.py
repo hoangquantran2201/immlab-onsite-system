@@ -310,7 +310,7 @@ st.markdown(
     .imm-banner-closed {
         background: rgba(250, 0, 0, 0.10);
         border: 1px solid rgba(250, 0, 0, 0.30);
-        color: #FF0000;
+        color: #FFFFFF;
     }
 
     /* --- Day Checkbox Tiles --- */
@@ -683,9 +683,6 @@ else:
             st.rerun()
 
     # --- Hàng KPI tổng quan nhanh ---
-    week_reg_count = 0
-    if not df_current.empty and 'Tuần đăng ký' in df_current.columns:
-        week_reg_count = int((df_current['Tuần đăng ký'].astype(str).str.strip() == week_str).sum())
 
     st.markdown(
         f"""
@@ -697,15 +694,10 @@ else:
             </div>
             <div class="imm-kpi-card">
                 <div class="imm-kpi-label">Trạng thái cổng</div>
-                <div class="imm-kpi-value" style="color: {'#34D399' if is_gate_open else '#FBBF24'};">
+                <div class="imm-kpi-value" style="color: {'#34D399' if is_gate_open else "#FF0000"};">
                     {'ĐANG MỞ' if is_gate_open else 'ĐANG ĐÓNG'}
                 </div>
                 <div class="imm-kpi-sub">Mở vào Chủ Nhật &amp; Thứ 2</div>
-            </div>
-            <div class="imm-kpi-card">
-                <div class="imm-kpi-label">Lượt đã ghi nhận tuần này</div>
-                <div class="imm-kpi-value">{week_reg_count}</div>
-                <div class="imm-kpi-sub">Đồng bộ từ Google Sheets</div>
             </div>
         </div>
         """,
@@ -768,7 +760,7 @@ else:
         st.markdown(
             """
             <div class="imm-banner imm-banner-closed">
-                <span>🟠</span>
+                <span style="width:10px; height:10px; border-radius:50%; background:radial-gradient(circle at 30% 30%, #ff6b6b, #ff0000); box-shadow:0 0 10px rgba(255, 0, 0, 0.75); display:inline-block; flex-shrink:0;"></span>
                 <span>Cổng đăng ký hiện đang <strong>ĐÓNG</strong>. Bạn chỉ có thể đăng ký vào <strong>Chủ Nhật</strong> và <strong>Thứ 2</strong> hàng tuần.</span>
             </div>
             """,
